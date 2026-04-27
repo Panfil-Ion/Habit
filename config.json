@@ -1,0 +1,6 @@
+{
+  "openai_api_key": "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",
+  "openai_model": "gpt-4o",
+  "db_path": "habit_tracker.db",
+  "reminder_time": "09:00"
+}
